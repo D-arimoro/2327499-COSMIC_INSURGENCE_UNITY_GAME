@@ -14,8 +14,8 @@ public class GameStateManager : MonoBehaviour
         for (int i=0; i < howMany; i++)
         {
             tmpAsteroid = Instantiate(prefab,
-                                               new Vector3(Random.Range(-7, 7),
-                                                           Random.Range(2, 170),
+                                               new Vector3(Random.Range(-12, 12),
+                                                           Random.Range(5, 250),
                                                            0),
                                                 Quaternion.identity);
 

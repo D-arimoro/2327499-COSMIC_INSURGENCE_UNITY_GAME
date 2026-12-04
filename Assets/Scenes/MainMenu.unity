@@ -285,7 +285,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 138, y: 339.02}
+  m_AnchoredPosition: {x: 131, y: 376}
   m_SizeDelta: {x: 100, y: 155.3374}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &295070601
@@ -308,7 +308,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3919305105292016589, guid: 4c2f8acf70dc3db489c973a238560c6a, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 2b8dc303e0fba1a4588556f220936760, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -699,8 +699,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -149, y: 45.200012}
-  m_SizeDelta: {x: 321.7856, y: 140.6914}
+  m_AnchoredPosition: {x: 159.49232, y: -159.17702}
+  m_SizeDelta: {x: 914.7704, y: 453.4665}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &944473122
 MonoBehaviour:
@@ -722,14 +722,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '#press A to move left
+  m_text: '> press A to move left
 
-    #press D to move right
+    > press D to move right
 
-    #press SPACEBAR
+    > press SPACEBAR
     to use powerup
 
-    #press LEFT-SHIFT to boost'
+    > press LEFT-SHIFT to boost'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: c8366adbb96bc794594ca838a3dee672, type: 2}
   m_sharedMaterial: {fileID: 6999578775471131794, guid: c8366adbb96bc794594ca838a3dee672, type: 2}
@@ -756,8 +756,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 20
-  m_fontSizeBase: 20
+  m_fontSize: 60
+  m_fontSizeBase: 60
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1295,7 +1295,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -129.76962, y: 311.04}
+  m_AnchoredPosition: {x: -133, y: 368}
   m_SizeDelta: {x: 88.2923, y: 99.3726}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1306225687
@@ -1318,7 +1318,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5103009383927912112, guid: 8f1d7c0ca1a0a854bad06295dadceb03, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 1bd6c74c058d5f143a391104c445e845, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1493,8 +1493,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -404, y: 45.2}
-  m_SizeDelta: {x: 162.1885, y: 159.6}
+  m_AnchoredPosition: {x: -338.12, y: 33.778}
+  m_SizeDelta: {x: 80.4574, y: 67.556}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1526956940
 MonoBehaviour:
@@ -1509,7 +1509,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.3, g: 0.3, b: 0.3, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

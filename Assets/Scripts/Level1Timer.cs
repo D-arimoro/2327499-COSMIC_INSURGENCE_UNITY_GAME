@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class Level1Timer : MonoBehaviour
 {
-    [SerializeField] private float levelTime = 35f;
+    [SerializeField] private float levelTime = 45f;
     [SerializeField] private TMP_Text timerText;
     private float timeLeft;
 

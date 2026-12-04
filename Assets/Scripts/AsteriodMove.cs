@@ -3,12 +3,12 @@ using UnityEngine;
 
 public class AsteroidMove : MonoBehaviour
 {   // assigning variable; keybinds, asteroid movement and rotation speed.
-    [SerializeField] public float normalSpeed = 4.0f;
-    [SerializeField] public float boostSpeed = 8.0f;
+    private float normalSpeed = 4.0f;
+    private float boostSpeed = 8.0f;
     public float accelerate = 5f;
-    public float decelerate = 4f;
+    public float decelerate = 2f;
     [SerializeField] public float rotationSpeed = 0.5f;
-    public KeyCode boostKey = KeyCode.LeftShift;
+    //public KeyCode boostKey = KeyCode.LeftShift;
     public Rigidbody2D myRigid;
     private float currentSpeed;
     private ParticleSystem myPart;
@@ -54,7 +54,7 @@ public class AsteroidMove : MonoBehaviour
         }
     }
 
-        private void OnCollisionExit2D(Collision2D collision)
+        private void OnCollisionExit2D(Collision2D collision) //particle system for asteroid explosions
         {
          if (myPart != null)
              {
@@ -64,7 +64,7 @@ public class AsteroidMove : MonoBehaviour
     }
         void Update() //visual acceleration and deceleration
     {
-        bool isBoosting = Input.GetKey(boostKey);
+        bool isBoosting = SpaceshipScript.IsBoosting;
         float targetSpeed = isBoosting ? boostSpeed : normalSpeed;
         float speedChange = isBoosting ? accelerate : decelerate;
 
